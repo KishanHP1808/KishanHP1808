@@ -17,7 +17,7 @@
 - 🖥️ EXPLORING OPERATING SYSTEMS AND COMPUTER TECHNOLOGIES
 - 🔧 EXPERIMENTING WITH ARDUINO AND HARDWARE PROJECTS
 
-<a href="https://kishan-hp-portfolio-bro.ai.studio/" target="_blank">
+<a href="https://kishan-hp-portfolio.ai.studio/" target="_blank">
   <img src="https://img.shields.io/badge/🌐_My_Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Portfolio"/>
 </a>
 
